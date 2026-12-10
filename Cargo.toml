@@ -54,7 +54,7 @@ tokio-util = { version = "0.7.18", features = ["rt"], optional = true }
 
 [dev-dependencies]
 postcard = { version = "1.1.1", features = ["use-std"] }
-prometheus-parse = "0.2"
+prometheus-parse = "0.3"
 tokio = { version = "1", features = ["io-util", "sync", "rt", "net", "fs", "macros", "time", "test-util"] }
 
 [target.'cfg(unix)'.dev-dependencies]
